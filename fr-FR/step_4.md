@@ -30,7 +30,7 @@ Dans cette étape, tu vas lâcher le fruit vers le bas de l’écran.
 > set drag mode [non glissable v]
 > +hide
 > forever
-> if <souris pressée ?> then
+> if <mouse down?> then
 > create clone of (moi-même v)
 > wait (0.1) seconds
 > end

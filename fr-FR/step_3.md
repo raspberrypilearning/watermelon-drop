@@ -14,7 +14,7 @@ Les fruits que tu lâches sont des **clones**, c'est-à-dire des copies du sprit
 > when green flag clicked
 > set drag mode [non glissable v]
 > forever
-> if <msouris pressée ?> then
+> if <mouse down?> then
 > +create clone of (moi-même v)
 > +wait (0.1) seconds
 > end

@@ -42,7 +42,7 @@ Dans cette étape, tu vas ajouter le premier fruit et le faire suivre le pointeu
 >
 > Fais en sorte que le fruit suive le pointeur de la souris.
 >
-> Wrap the `go to x: y:`{:class="block3motion"} block in a `forever`{:class="block3control"} loop, and change its `x` to the `mouse x`{:class="block3sensing"} position.
+> Place le bloc `aller à x: y:` {:class="block3motion"} dans une boucle `répéter indéfiniment`{:class="block3control"}, puis remplace sa valeur **x** par la position `souris x`{:class="block3sensing"}.
 >
 > ```blocks3
 > when green flag clicked
@@ -74,7 +74,7 @@ Dans cette étape, tu vas ajouter le premier fruit et le faire suivre le pointeu
 > when green flag clicked
 > set drag mode [non glissable v]
 > forever
-> +if <souris pressée ?> then
+> +if <mouse down?> then
 > go to x: (souris x) y: (115)
 > end
 > end
