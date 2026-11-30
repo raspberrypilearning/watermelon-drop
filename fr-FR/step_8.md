@@ -11,12 +11,12 @@ Dans cette étape, tu feras disparaître chaque fruit lorsqu'il correspondra.
 > ```blocks3
 > when I start as a clone
 > switch costume to (pick random (1) to (3))
-> go to x: (mouse x) y: (115)
+> go to x: (souris x) y: (115)
 > start sound (Pop v)
 > show
 > forever
 > change y by (-4)
-> if <touching (Floor v)?> then
+> if <touching (Sol v)?> then
 > change y by (4.1)
 > end
 > +if < > then
@@ -39,10 +39,10 @@ Dans cette étape, tu feras disparaître chaque fruit lorsqu'il correspondra.
 > ```blocks3
 > forever
 > change y by (-4)
-> if <touching (Floor v)?> then
+> if <touching (Sol v)?> then
 > change y by (4.1)
 > end
-> +if <(costume [number v]) = (1)> then
+> +if <(costume [numéro v]) = (1)> then
 > if <touching color (#4e9a06)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -66,10 +66,10 @@ Dans cette étape, tu feras disparaître chaque fruit lorsqu'il correspondra.
 > ```blocks3
 > forever
 > change y by (-4)
-> if <touching (Floor v)?> then
+> if <touching (Sol v)?> then
 > change y by (4.1)
 > end
-> if <(costume [number v]) = (1)> then
+> if <(costume [numéro v]) = (1)> then
 > if <touching color (#4e9a06)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -77,7 +77,7 @@ Dans cette étape, tu feras disparaître chaque fruit lorsqu'il correspondra.
 > delete this clone
 > end
 > end
-> +if <(costume [number v]) = (2)> then
+> +if <(costume [numéro v]) = (2)> then
 > if <touching color (#ec1c2c)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -93,7 +93,7 @@ Dans cette étape, tu feras disparaître chaque fruit lorsqu'il correspondra.
 > Puis duplique une fois de plus pour ton **troisième** fruit. Ajoute `égal`{:class="block3operators"} à `3`, et utilise la pipette pour sélectionner cette couleur.
 >
 > ```blocks3
-> +if <(costume [number v]) = (3)> then
+> +if <(costume [numéro v]) = (3)> then
 > if <touching color (#edd51c)?> then
 > change y by (-4.2)
 > wait (0.2) seconds

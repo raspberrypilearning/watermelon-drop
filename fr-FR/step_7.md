@@ -33,12 +33,12 @@ Dans cette étape, tu ajouteras plus de fruits !
 > ```blocks3
 > when I start as a clone
 > +switch costume to (pick random (1) to (3))
-> go to x: (mouse x) y: (115)
+> go to x: (souris x) y: (115)
 > start sound (Pop v)
 > show
 > forever
 > change y by (-4)
-> if <touching (Floor v)?> then
+> if <touching (Sol v)?> then
 > change y by (4.1)
 > end
 > if <touching color (#4e9a06)?> then

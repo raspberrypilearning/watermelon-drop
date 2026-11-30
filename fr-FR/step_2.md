@@ -34,7 +34,7 @@ Dans cette étape, tu vas ajouter le premier fruit et le faire suivre le pointeu
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > go to x: (0) y: (115)
 > ```
 
@@ -46,9 +46,9 @@ Dans cette étape, tu vas ajouter le premier fruit et le faire suivre le pointeu
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > +forever
-> go to x: (mouse x) y: (115)
+> go to x: (souris x) y: (115)
 > end
 > ```
 
@@ -58,10 +58,10 @@ Dans cette étape, tu vas ajouter le premier fruit et le faire suivre le pointeu
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > forever
 > +if <> then
-> go to x: (mouse x) y: (115)
+> go to x: (souris x) y: (115)
 > end
 > end
 > ```
@@ -72,10 +72,10 @@ Dans cette étape, tu vas ajouter le premier fruit et le faire suivre le pointeu
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [not draggable v]
+> set drag mode [non glissable v]
 > forever
-> +if <mouse down?> then
-> go to x: (mouse x) y: (115)
+> +if <souris pressée ?> then
+> go to x: (souris x) y: (115)
 > end
 > end
 > ```

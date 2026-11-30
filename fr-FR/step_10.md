@@ -11,7 +11,7 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > Utilise un bloc `plus de`{:class="block3operators"} et fais glisser le bloc `position y`{:class="block3motion"} dans la première case.
 >
 > ```blocks3
-> if <(costume [number v]) = (3)> then
+> if <(costume [numéro v]) = (3)> then
 > if <touching color (#edd51c)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -28,7 +28,7 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > Dans la deuxième case, indique le nombre qui correspond au point le plus haut souhaité.
 >
 > ```blocks3
-> +if <(y position) > (111)> then
+> +if <(position y) > (111)> then
 > end
 > ```
 
@@ -37,8 +37,8 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > Si un fruit finit par dépasser ce nombre, `envoyer à tous et attendre`{:class="block3events"} un message `Game over`.
 >
 > ```blocks3
-> if <(y position) > (111)> then
-> +broadcast (Game over v) and wait
+> if <(position y) > (111)> then
+> +broadcast (Partie terminée v) and wait
 > end
 > ```
 
@@ -64,11 +64,11 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > Ensuite, fais en sorte qu'il s'affiche lorsqu'il reçoit le message `Partie terminée`. Tu peux également ajouter un `son`{:class="block3sound"}.
 >
 > ```blocks3
-> when I receive (Game over v)
-> go to (front v) layer
+> when I receive (Partie terminée v)
+> go to (avant v) layer
 > show
 > play sound (Lose v) until done
-> stop (all v)
+> stop (tout v)
 > ```
 
 **Test :** clique sur le drapeau vert et remplis la case jusqu'à ce que les fruits atteignent le haut. Ton écran 'Game Over' devrait apparaître et le jeu devrait s'arrêter.
