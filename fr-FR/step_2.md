@@ -42,7 +42,7 @@ Dans cette étape, tu vas ajouter le premier fruit et le faire suivre le pointeu
 >
 > Fais en sorte que le fruit suive le pointeur de la souris.
 >
-> Place le bloc `aller à x: y:` {:class="block3motion"} dans une boucle `répéter indéfiniment`{:class="block3control"}, puis remplace sa valeur **x** par la position `souris x`{:class="block3sensing"}.
+> Place le bloc `aller à x: y:`{:class="block3motion"} dans une boucle `répéter indéfiniment`{:class="block3control"}, puis remplace sa valeur **x** par la position `souris x`{:class="block3sensing"}.
 >
 > ```blocks3
 > when green flag clicked
