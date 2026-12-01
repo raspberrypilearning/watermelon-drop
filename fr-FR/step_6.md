@@ -79,7 +79,7 @@ Dans cette étape, utilise `couleur touchée ?`{:class="block3sensing"} pour fa
 > ```blocks3
 > forever
 > change y by (-4)
-> if <touching (Floor v)?> then
+> if <touching (Sol v)?> then
 > change y by (4.1)
 > end
 > if <touching color (#4e9a06)?> then

@@ -6,7 +6,7 @@ Les fruits que tu lâches sont des **clones**, c'est-à-dire des copies du sprit
 >
 > ![le sprite fruit.](images/fruit.png){:width="150"}
 >
-> Ajoute un bloc `créer un clone`{:class="block3control"} qui crée une copie à chaque clic de souris. Il y a un `attendre` court{:class="block3control"} pour éviter que des centaines d'éléments n'apparaissent en même temps.
+> Ajoute un bloc `créer un clone`{:class="block3control"} qui crée une copie à chaque clic de souris. Il y a un `attendre`{:class="block3control"} court pour éviter que des centaines d'éléments n'apparaissent en même temps.
 >
 > Retire le bloc `aller à x: y:`{:class="block3motion"} : le clone l'utilisera ensuite.
 >
