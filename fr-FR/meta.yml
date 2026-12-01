@@ -16,7 +16,7 @@ steps:
   - title: Ajouter plus de fruits
   - title: Faire disparaître les fruits
   - title: Empiler les fruits
-  - title: Ajouter un message Game Over
+  - title: Ajouter un message Partie terminée
     completion:
       - internal
   - title: Plus de défis

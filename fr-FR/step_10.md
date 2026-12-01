@@ -28,7 +28,7 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > Dans la deuxième case, indique le nombre qui correspond au point le plus haut souhaité.
 >
 > ```blocks3
-> +if <(ordonnée y) > (111)> then
+> +if <(y position) > (111)> then
 > end
 > ```
 
@@ -37,7 +37,7 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > Si un fruit finit par dépasser ce nombre, `envoyer à tous et attendre`{:class="block3events"} un message `Partie terminée`.
 >
 > ```blocks3
-> if <(ordonnée y) > (111)> then
+> if <(y position) > (111)> then
 > +broadcast (Partie terminée v) and wait
 > end
 > ```
