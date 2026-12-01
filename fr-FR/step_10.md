@@ -1,4 +1,4 @@
-## Ajouter un message Game Over
+## Ajouter un message Partie terminée
 
 La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 
@@ -34,7 +34,7 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 
 > [!TASK]
 >
-> Si un fruit finit par dépasser ce nombre, `envoyer à tous et attendre`{:class="block3events"} un message `Game over`.
+> Si un fruit finit par dépasser ce nombre, `envoyer à tous et attendre`{:class="block3events"} un message `Partie terminée`.
 >
 > ```blocks3
 > if <(position y) > (111)> then
@@ -44,9 +44,9 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 
 > [!TASK]
 >
-> Crée un nouveau sprite avec l’outil Peindre et dessine ton écran Game Over.
+> Crée un nouveau sprite avec l’outil Peindre et dessine ton écran Partie terminée.
 >
-> ![Création d'un nouveau sprite pour l'écran 'Game over'.](images/sprite-paint.png){:width="200"}
+> ![Création d'un nouveau sprite pour l'écran 'Partie terminée'.](images/sprite-paint.png){:width="200"}
 
 > [!TASK]
 >
@@ -71,6 +71,6 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > stop (tout v)
 > ```
 
-**Test :** clique sur le drapeau vert et remplis la case jusqu'à ce que les fruits atteignent le haut. Ton écran 'Game Over' devrait apparaître et le jeu devrait s'arrêter.
+**Test :** clique sur le drapeau vert et remplis la case jusqu'à ce que les fruits atteignent le haut. Ton écran 'Partie terminée' devrait apparaître et le jeu devrait s'arrêter.
 
 ![Un exemple d'écran 'Game over'.](images/game-over.png){:width="450"}
