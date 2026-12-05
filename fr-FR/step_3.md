@@ -6,16 +6,16 @@ Les fruits que tu lâches sont des **clones**, c'est-à-dire des copies du sprit
 >
 > ![le sprite fruit.](images/fruit.png){:width="150"}
 >
-> Ajoute un bloc `créer un clone`{:class="block3control"} qui crée une copie à chaque clic de souris. Il y a un `attendre`{:class="block3control"} court pour éviter que des centaines d'éléments n'apparaissent en même temps.
+> Ajoute un bloc `créer un clone`{:class="block3control"} qui crée une copie à chaque clic de souris. Il y a un `attendre` court{:class="block3control"} pour éviter que des centaines d'éléments n'apparaissent en même temps.
 >
 > Retire le bloc `aller à x: y:`{:class="block3motion"} : le clone l'utilisera ensuite.
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [non glissable v]
+> set drag mode [not draggable v]
 > forever
 > if <mouse down?> then
-> +create clone of (moi-même v)
+> +create clone of (myself v)
 > +wait (0.1) seconds
 > end
 > end
@@ -25,11 +25,11 @@ Les fruits que tu lâches sont des **clones**, c'est-à-dire des copies du sprit
 >
 > Indique à chaque clone ce qu'il doit faire lorsqu'il apparaît.
 >
-> Ajoute un bloc `quand je commence comme un clone`{:class="block3control"}, puis replace le bloc de position `aller à x: y:`{:class="block3motion"}.
+> Ajoute un bloc `quand je commence comme un clone`{:class="block3control"} , puis replace le bloc de position `aller à x: y:`{:class="block3motion"}.
 >
 > ```blocks3
 > when I start as a clone
-> go to x: (souris x) y: (115)
+> go to x: (mouse x) y: (115)
 > ```
 
 > [!TASK]
@@ -52,7 +52,7 @@ Les fruits que tu lâches sont des **clones**, c'est-à-dire des copies du sprit
 >
 > ```blocks3
 > when I start as a clone
-> go to x: (souris x) y: (115)
+> go to x: (mouse x) y: (115)
 > +start sound (Pop v)
 > ```
 
