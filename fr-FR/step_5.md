@@ -24,7 +24,7 @@ Ajoute un sol et fais en sorte que le fruit atterrisse dessus.
 >
 > ```blocks3
 > when green flag clicked
-> set drag mode [non glissable v]
+> set drag mode [not draggable v]
 > go to x: (0) y: (-125)
 > ```
 
@@ -37,7 +37,7 @@ Ajoute un sol et fais en sorte que le fruit atterrisse dessus.
 > ```blocks3
 > forever
 > change y by (-4)
-> +if <touching (Sol v)?> then
+> +if <touching (Floor v)?> then
 > change y by (4.1)
 > end
 > end
