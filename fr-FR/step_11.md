@@ -15,7 +15,7 @@ Tu as créé un jeu complet de lâcher de fruits. Voici d'autres façons de le p
 > ```blocks3
 > when green flag clicked
 > forever
-> play sound (ta musique v) until done
+> play sound (your track v) until done
 > end
 > ```
 
@@ -31,7 +31,7 @@ Tu as créé un jeu complet de lâcher de fruits. Voici d'autres façons de le p
 > when green flag clicked
 > go to x: (-8) y: (159)
 > forever
-> set x to (souris x)
+> set x to (mouse x)
 > end
 > ```
 
@@ -43,7 +43,7 @@ Tu as créé un jeu complet de lâcher de fruits. Voici d'autres façons de le p
 >
 > ```blocks3
 > when green flag clicked
-> go to (arrière v) layer
+> go to (back v) layer
 > ```
 
 > [!TASK]
@@ -59,11 +59,4 @@ Tu as créé un jeu complet de lâcher de fruits. Voici d'autres façons de le p
 > delete this clone
 > ```
 
-***
-Ce projet a été traduit par des bénévoles:
 
-Jonathan Vannieuwkerke
-
-Michel Arnols
-
-Grâce aux bénévoles, nous pouvons donner aux gens du monde entier la chance d'apprendre dans leur propre langue. Vous pouvez nous aider à atteindre plus de personnes en vous portant volontaire pour la traduction - plus d'informations sur [rpf.io/translate](https://rpf.io/translate).

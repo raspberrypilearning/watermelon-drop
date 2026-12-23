@@ -18,12 +18,12 @@ Dans cette étape, utilise `couleur touchée ?`{:class="block3sensing"} pour fa
 >
 > ```blocks3
 > when I start as a clone
-> go to x: (souris x) y: (115)
+> go to x: (mouse x) y: (115)
 > start sound (Pop v)
 > show
 > forever
 > change y by (-4)
-> if <touching (Sol v)?> then
+> if <touching (Floor v)?> then
 > change y by (4.1)
 > end
 > +if <touching color ()?> then
@@ -44,7 +44,7 @@ Dans cette étape, utilise `couleur touchée ?`{:class="block3sensing"} pour fa
 > ```blocks3
 > forever
 > change y by (-4)
-> if <touching (Sol v)?> then
+> if <touching (Floor v)?> then
 > change y by (4.1)
 > end
 > if <touching color (#4e9a06)?> then
@@ -61,7 +61,7 @@ Dans cette étape, utilise `couleur touchée ?`{:class="block3sensing"} pour fa
 > ```blocks3
 > forever
 > change y by (-4)
-> if <touching (Sol v)?> then
+> if <touching (Floor v)?> then
 > change y by (4.1)
 > end
 > if <touching color (#4e9a06)?> then
@@ -79,7 +79,7 @@ Dans cette étape, utilise `couleur touchée ?`{:class="block3sensing"} pour fa
 > ```blocks3
 > forever
 > change y by (-4)
-> if <touching (Sol v)?> then
+> if <touching (Floor v)?> then
 > change y by (4.1)
 > end
 > if <touching color (#4e9a06)?> then
