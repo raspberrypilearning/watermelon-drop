@@ -1,4 +1,4 @@
-## Ajouter un message Partie terminée
+## Ajouter un message Game Over
 
 La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 
@@ -8,10 +8,10 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 >
 > En bas, à l'intérieur de la boucle `répéter indéfiniment`{:class="block3control"}, ajoute un autre bloc `si`{:class="block3control"}.
 >
-> Utilise un bloc `plus de`{:class="block3operators"} et fais glisser le bloc `ordonnée y`{:class="block3motion"} dans la première case.
+> Utilise un bloc `plus de`{:class="block3operators"} et fais glisser le bloc `position y`{:class="block3motion"} dans la première case.
 >
 > ```blocks3
-> if <(costume [numéro v]) = (3)> then
+> if <(costume [number v]) = (3)> then
 > if <touching color (#edd51c)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -34,19 +34,19 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 
 > [!TASK]
 >
-> Si un fruit finit par dépasser ce nombre, `envoyer à tous et attendre`{:class="block3events"} un message `Partie terminée`.
+> Si un fruit finit par dépasser ce nombre, `envoyer à tous et attendre`{:class="block3events"} un message `Game over`.
 >
 > ```blocks3
 > if <(y position) > (111)> then
-> +broadcast (Partie terminée v) and wait
+> +broadcast (Game over v) and wait
 > end
 > ```
 
 > [!TASK]
 >
-> Crée un nouveau sprite avec l’outil Peindre et dessine ton écran Partie terminée.
+> Crée un nouveau sprite avec l’outil Peindre et dessine ton écran Game Over.
 >
-> ![Création d'un nouveau sprite pour l'écran 'Partie terminée'.](images/sprite-paint.png){:width="200"}
+> ![Création d'un nouveau sprite pour l'écran 'Game over'.](images/sprite-paint.png){:width="200"}
 
 > [!TASK]
 >
@@ -64,13 +64,13 @@ La partie s'arrêtera lorsque la pile de fruits sera trop haute.
 > Ensuite, fais en sorte qu'il s'affiche lorsqu'il reçoit le message `Partie terminée`. Tu peux également ajouter un `son`{:class="block3sound"}.
 >
 > ```blocks3
-> when I receive (Partie terminée v)
-> go to (avant v) layer
+> when I receive (Game over v)
+> go to (front v) layer
 > show
 > play sound (Lose v) until done
-> stop (tout v)
+> stop (all v)
 > ```
 
-**Test :** clique sur le drapeau vert et remplis la case jusqu'à ce que les fruits atteignent le haut. Ton écran 'Partie terminée' devrait apparaître et le jeu devrait s'arrêter.
+**Test :** clique sur le drapeau vert et remplis la case jusqu'à ce que les fruits atteignent le haut. Ton écran 'Game Over' devrait apparaître et le jeu devrait s'arrêter.
 
 ![Un exemple d'écran 'Game over'.](images/game-over.png){:width="450"}
