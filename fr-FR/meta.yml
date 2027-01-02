@@ -1,4 +1,3 @@
----
 title: Lâcher de pastèques
 hero_image: images/banner.png
 description: Crée un jeu de lâcher de fruits dans ce projet d'arcade Code Club.
@@ -16,7 +15,7 @@ steps:
   - title: Ajouter plus de fruits
   - title: Faire disparaître les fruits
   - title: Empiler les fruits
-  - title: Ajouter un message Partie terminée
+  - title: Ajouter un message Game Over
     completion:
       - internal
   - title: Plus de défis

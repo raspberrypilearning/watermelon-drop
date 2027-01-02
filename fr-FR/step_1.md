@@ -5,6 +5,6 @@ Crée un jeu amusant de lâcher de fruits inspiré du jeu de la pastèque (Suika
 > [!NOPRINT]
 >
 > <div class="scratch-preview">
->  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/1445966506/?autostart=false" frameborder="0"></iframe>
+>  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/1365018960/?autostart=false" frameborder="0"></iframe>
 > </div>
 

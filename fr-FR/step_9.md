@@ -9,7 +9,7 @@ Dans cette étape, tu empileras les fruits qui ne correspondent pas, afin que la
 > Pour le premier costume fruit, ajoute un autre bloc `si`{:class="block3control"} à l'intérieur de la vérification `numéro du costume`{:class="block3looks"}.
 >
 > ```blocks3
-> if <(costume [numéro v]) = (1)> then
+> if <(costume [number v]) = (1)> then
 > if <touching color (#4e9a06)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -26,7 +26,7 @@ Dans cette étape, tu empileras les fruits qui ne correspondent pas, afin que la
 > Fais glisser sur un bloc `ou`{:class="block3operators"}.
 >
 > ```blocks3
-> if <(costume [numéro v]) = (1)> then
+> if <(costume [number v]) = (1)> then
 > if <touching color (#4e9a06)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -43,7 +43,7 @@ Dans cette étape, tu empileras les fruits qui ne correspondent pas, afin que la
 > Ajoute ensuite des blocs `couleur touchée ?`{:class="block3sensing"} pour **tous tes autres fruits**.
 >
 > ```blocks3
-> if <(costume [numéro v]) = (1)> then
+> if <(costume [number v]) = (1)> then
 > if <touching color (#4e9a06)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
@@ -64,7 +64,7 @@ Dans cette étape, tu empileras les fruits qui ne correspondent pas, afin que la
 > Ensuite, `ajouter à y`{:class="block3motion"} pour que les fruits s'empilent sur d'autres fruits de la même manière qu'avec le **sol**.
 >
 > ```blocks3
-> if <(costume [numéro v]) = (1)> then
+> if <(costume [number v]) = (1)> then
 > if <touching color (#4e9a06)?> then
 > change y by (-4.2)
 > wait (0.2) seconds
